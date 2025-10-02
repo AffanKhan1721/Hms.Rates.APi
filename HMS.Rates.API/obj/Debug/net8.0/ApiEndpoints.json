@@ -1,0 +1,23 @@
+[
+  {
+    "ContainingType": "HMS.Rates.API.Controllers.RatesController",
+    "Method": "Get",
+    "RelativePath": "api/Rates",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "roomType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nights",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
